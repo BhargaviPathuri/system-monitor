@@ -1,0 +1,185 @@
+2026-03-23 12:40:44,133 - Metrics: {'cpu': 23.3, 'memory': 79.7, 'disk': 31.0}
+2026-03-23 12:40:50,136 - Metrics: {'cpu': 17.7, 'memory': 78.8, 'disk': 31.0}
+2026-03-23 12:40:56,141 - Metrics: {'cpu': 21.4, 'memory': 78.6, 'disk': 31.0}
+2026-03-23 12:41:02,146 - Metrics: {'cpu': 18.0, 'memory': 78.0, 'disk': 31.0}
+2026-03-23 12:41:08,150 - Metrics: {'cpu': 15.9, 'memory': 78.0, 'disk': 31.0}
+2026-03-23 12:41:14,154 - Metrics: {'cpu': 15.0, 'memory': 77.9, 'disk': 31.0}
+2026-03-23 12:41:20,157 - Metrics: {'cpu': 18.8, 'memory': 77.9, 'disk': 31.0}
+2026-03-23 12:41:26,162 - Metrics: {'cpu': 22.1, 'memory': 77.8, 'disk': 31.0}
+2026-03-23 12:41:32,166 - Metrics: {'cpu': 24.2, 'memory': 77.5, 'disk': 31.0}
+2026-03-23 12:41:38,167 - Metrics: {'cpu': 16.9, 'memory': 77.8, 'disk': 31.0}
+2026-03-23 12:41:44,172 - Metrics: {'cpu': 18.4, 'memory': 78.3, 'disk': 31.0}
+2026-03-23 12:41:50,176 - Metrics: {'cpu': 16.4, 'memory': 78.4, 'disk': 31.0}
+2026-03-23 12:41:56,178 - Metrics: {'cpu': 12.4, 'memory': 78.3, 'disk': 31.0}
+2026-03-23 12:42:02,180 - Metrics: {'cpu': 18.2, 'memory': 78.0, 'disk': 31.0}
+2026-03-23 12:42:08,182 - Metrics: {'cpu': 16.8, 'memory': 78.3, 'disk': 31.0}
+2026-03-23 12:42:14,187 - Metrics: {'cpu': 15.4, 'memory': 78.4, 'disk': 31.0}
+2026-03-23 12:42:20,192 - Metrics: {'cpu': 17.2, 'memory': 78.4, 'disk': 31.0}
+2026-03-23 12:42:26,199 - Metrics: {'cpu': 24.9, 'memory': 78.3, 'disk': 31.0}
+2026-03-23 12:42:32,203 - Metrics: {'cpu': 14.1, 'memory': 77.0, 'disk': 31.0}
+2026-03-23 12:42:38,208 - Metrics: {'cpu': 19.9, 'memory': 77.0, 'disk': 31.0}
+2026-03-23 12:42:44,213 - Metrics: {'cpu': 11.5, 'memory': 76.7, 'disk': 31.0}
+2026-03-23 12:42:50,217 - Metrics: {'cpu': 21.8, 'memory': 76.6, 'disk': 31.0}
+2026-03-23 12:42:56,222 - Metrics: {'cpu': 17.2, 'memory': 76.6, 'disk': 31.0}
+2026-03-23 12:43:02,230 - Metrics: {'cpu': 18.8, 'memory': 76.8, 'disk': 31.0}
+2026-03-23 12:43:08,233 - Metrics: {'cpu': 18.1, 'memory': 77.0, 'disk': 31.0}
+2026-03-23 12:43:14,237 - Metrics: {'cpu': 16.9, 'memory': 77.1, 'disk': 31.0}
+2026-03-23 12:43:20,240 - Metrics: {'cpu': 15.9, 'memory': 77.3, 'disk': 31.0}
+2026-03-23 12:43:26,244 - Metrics: {'cpu': 11.8, 'memory': 77.1, 'disk': 31.0}
+2026-03-23 12:43:32,251 - Metrics: {'cpu': 11.0, 'memory': 77.0, 'disk': 31.0}
+2026-03-23 12:43:38,255 - Metrics: {'cpu': 17.4, 'memory': 77.0, 'disk': 31.0}
+2026-03-23 12:43:44,261 - Metrics: {'cpu': 14.4, 'memory': 77.3, 'disk': 31.0}
+2026-03-23 12:43:50,266 - Metrics: {'cpu': 15.3, 'memory': 77.1, 'disk': 31.0}
+2026-03-23 12:43:56,270 - Metrics: {'cpu': 11.2, 'memory': 76.9, 'disk': 31.0}
+2026-03-23 12:44:02,273 - Metrics: {'cpu': 20.5, 'memory': 76.9, 'disk': 31.0}
+2026-03-23 12:44:08,278 - Metrics: {'cpu': 11.9, 'memory': 77.4, 'disk': 31.0}
+2026-03-23 12:44:14,284 - Metrics: {'cpu': 9.9, 'memory': 77.3, 'disk': 31.0}
+2026-03-23 12:44:20,289 - Metrics: {'cpu': 15.8, 'memory': 77.7, 'disk': 31.0}
+2026-03-23 12:44:26,293 - Metrics: {'cpu': 15.3, 'memory': 77.4, 'disk': 31.0}
+2026-03-23 12:44:32,296 - Metrics: {'cpu': 11.7, 'memory': 77.3, 'disk': 31.0}
+2026-03-23 12:44:38,299 - Metrics: {'cpu': 34.8, 'memory': 74.8, 'disk': 31.0}
+2026-03-23 12:44:44,301 - Metrics: {'cpu': 38.5, 'memory': 79.4, 'disk': 31.0}
+2026-03-23 12:44:50,304 - Metrics: {'cpu': 18.6, 'memory': 79.9, 'disk': 31.0}
+2026-03-23 12:44:56,308 - Metrics: {'cpu': 16.1, 'memory': 79.6, 'disk': 31.0}
+2026-03-23 12:45:02,313 - Metrics: {'cpu': 13.7, 'memory': 79.4, 'disk': 31.0}
+2026-03-23 12:45:08,316 - Metrics: {'cpu': 20.1, 'memory': 79.1, 'disk': 31.0}
+2026-03-23 12:45:14,318 - Metrics: {'cpu': 26.7, 'memory': 77.9, 'disk': 31.0}
+2026-03-23 12:45:20,322 - Metrics: {'cpu': 19.5, 'memory': 79.7, 'disk': 31.0}
+2026-03-23 12:45:26,324 - Metrics: {'cpu': 10.8, 'memory': 77.9, 'disk': 31.0}
+2026-03-23 12:45:32,328 - Metrics: {'cpu': 16.2, 'memory': 77.8, 'disk': 31.0}
+2026-03-23 12:45:38,330 - Metrics: {'cpu': 17.2, 'memory': 77.5, 'disk': 31.0}
+2026-03-23 12:45:44,333 - Metrics: {'cpu': 8.5, 'memory': 77.8, 'disk': 31.0}
+2026-03-23 12:45:50,337 - Metrics: {'cpu': 16.6, 'memory': 77.7, 'disk': 31.0}
+2026-03-23 12:45:56,340 - Metrics: {'cpu': 16.1, 'memory': 78.1, 'disk': 31.0}
+2026-03-23 12:46:02,344 - Metrics: {'cpu': 13.5, 'memory': 78.0, 'disk': 31.0}
+2026-03-23 12:46:08,346 - Metrics: {'cpu': 14.8, 'memory': 78.0, 'disk': 31.0}
+2026-03-23 12:46:12,333 - Metrics: {'cpu': 23.5, 'memory': 79.0, 'disk': 31.0}
+2026-03-23 12:46:14,354 - Metrics: {'cpu': 22.8, 'memory': 79.0, 'disk': 31.0}
+2026-03-23 12:46:18,337 - Metrics: {'cpu': 15.6, 'memory': 78.9, 'disk': 31.0}
+2026-03-23 12:46:20,358 - Metrics: {'cpu': 17.7, 'memory': 79.0, 'disk': 31.0}
+2026-03-23 12:46:24,340 - Metrics: {'cpu': 15.6, 'memory': 79.2, 'disk': 31.0}
+2026-03-23 12:46:26,365 - Metrics: {'cpu': 19.1, 'memory': 79.3, 'disk': 31.0}
+2026-03-23 12:46:30,346 - Metrics: {'cpu': 18.7, 'memory': 79.3, 'disk': 31.0}
+2026-03-23 12:46:32,369 - Metrics: {'cpu': 15.5, 'memory': 79.2, 'disk': 31.0}
+2026-03-23 12:46:36,350 - Metrics: {'cpu': 24.5, 'memory': 79.5, 'disk': 31.0}
+2026-03-23 12:46:38,373 - Metrics: {'cpu': 30.0, 'memory': 80.5, 'disk': 31.0}
+2026-03-23 12:46:42,358 - Metrics: {'cpu': 13.0, 'memory': 80.2, 'disk': 31.0}
+2026-03-23 12:46:42,360 - Alerts: ['High Memory usage']
+2026-03-23 12:46:48,364 - Metrics: {'cpu': 12.8, 'memory': 80.1, 'disk': 31.0}
+2026-03-23 12:46:48,365 - Alerts: ['High Memory usage']
+2026-03-23 12:46:54,368 - Metrics: {'cpu': 16.3, 'memory': 80.0, 'disk': 31.0}
+2026-03-23 12:47:00,371 - Metrics: {'cpu': 16.5, 'memory': 79.2, 'disk': 31.0}
+2026-03-23 12:47:06,373 - Metrics: {'cpu': 26.2, 'memory': 79.8, 'disk': 31.0}
+2026-03-23 12:47:12,378 - Metrics: {'cpu': 27.9, 'memory': 79.2, 'disk': 31.0}
+2026-03-23 12:47:18,384 - Metrics: {'cpu': 18.8, 'memory': 79.4, 'disk': 31.0}
+2026-03-23 12:47:24,389 - Metrics: {'cpu': 20.2, 'memory': 79.4, 'disk': 31.0}
+2026-03-23 12:47:30,393 - Metrics: {'cpu': 8.6, 'memory': 79.4, 'disk': 31.0}
+2026-03-23 12:47:36,395 - Metrics: {'cpu': 21.6, 'memory': 79.6, 'disk': 31.0}
+2026-03-23 12:47:42,398 - Metrics: {'cpu': 19.2, 'memory': 80.4, 'disk': 31.0}
+2026-03-23 12:47:42,399 - Alerts: ['High Memory usage']
+2026-03-23 12:47:48,403 - Metrics: {'cpu': 19.2, 'memory': 80.7, 'disk': 31.0}
+2026-03-23 12:47:48,404 - Alerts: ['High Memory usage']
+2026-03-23 12:47:54,408 - Metrics: {'cpu': 11.7, 'memory': 80.7, 'disk': 31.0}
+2026-03-23 12:47:54,409 - Alerts: ['High Memory usage']
+2026-03-23 12:48:00,413 - Metrics: {'cpu': 12.5, 'memory': 80.7, 'disk': 31.0}
+2026-03-23 12:48:00,414 - Alerts: ['High Memory usage']
+2026-03-23 12:48:06,417 - Metrics: {'cpu': 17.2, 'memory': 81.3, 'disk': 31.0}
+2026-03-23 12:48:06,419 - Alerts: ['High Memory usage']
+2026-03-23 12:48:12,422 - Metrics: {'cpu': 25.4, 'memory': 79.0, 'disk': 31.0}
+2026-03-23 12:48:18,424 - Metrics: {'cpu': 12.6, 'memory': 78.8, 'disk': 31.0}
+2026-03-23 12:48:24,430 - Metrics: {'cpu': 11.1, 'memory': 78.3, 'disk': 31.0}
+2026-03-23 12:48:30,435 - Metrics: {'cpu': 12.2, 'memory': 78.2, 'disk': 31.0}
+2026-03-23 12:48:36,438 - Metrics: {'cpu': 13.1, 'memory': 77.4, 'disk': 31.0}
+2026-03-23 12:48:42,443 - Metrics: {'cpu': 13.5, 'memory': 77.2, 'disk': 31.0}
+2026-03-23 12:48:48,447 - Metrics: {'cpu': 18.6, 'memory': 77.5, 'disk': 31.0}
+2026-03-23 12:48:54,449 - Metrics: {'cpu': 11.2, 'memory': 77.5, 'disk': 31.0}
+2026-03-23 12:49:00,452 - Metrics: {'cpu': 12.9, 'memory': 77.6, 'disk': 31.0}
+2026-03-23 12:49:06,453 - Metrics: {'cpu': 23.3, 'memory': 78.2, 'disk': 31.0}
+2026-03-23 12:49:12,460 - Metrics: {'cpu': 14.9, 'memory': 78.1, 'disk': 31.0}
+2026-03-23 12:49:18,477 - Metrics: {'cpu': 21.4, 'memory': 77.5, 'disk': 31.0}
+2026-03-23 12:49:24,482 - Metrics: {'cpu': 14.8, 'memory': 77.1, 'disk': 31.0}
+2026-03-23 12:49:30,489 - Metrics: {'cpu': 12.1, 'memory': 77.0, 'disk': 31.0}
+2026-03-23 12:49:36,494 - Metrics: {'cpu': 17.1, 'memory': 77.0, 'disk': 31.0}
+2026-03-23 12:49:42,497 - Metrics: {'cpu': 27.1, 'memory': 78.8, 'disk': 31.0}
+2026-03-23 12:49:48,500 - Metrics: {'cpu': 22.0, 'memory': 80.4, 'disk': 31.0}
+2026-03-23 12:49:48,500 - Alerts: ['High Memory usage']
+2026-03-23 12:49:54,506 - Metrics: {'cpu': 16.3, 'memory': 80.3, 'disk': 31.0}
+2026-03-23 12:49:54,507 - Alerts: ['High Memory usage']
+2026-03-23 12:50:00,509 - Metrics: {'cpu': 19.1, 'memory': 80.0, 'disk': 31.0}
+2026-03-23 12:50:06,517 - Metrics: {'cpu': 15.9, 'memory': 79.8, 'disk': 31.0}
+2026-03-23 12:50:12,522 - Metrics: {'cpu': 16.5, 'memory': 80.5, 'disk': 31.0}
+2026-03-23 12:50:12,523 - Alerts: ['High Memory usage']
+2026-03-23 12:50:18,528 - Metrics: {'cpu': 27.7, 'memory': 80.6, 'disk': 31.0}
+2026-03-23 12:50:18,529 - Alerts: ['High Memory usage']
+2026-03-23 12:50:20,569 - Metrics: {'cpu': 19.1, 'memory': 80.6, 'disk': 31.0}
+2026-03-23 12:50:20,570 - Alerts: ['High Memory usage']
+2026-03-23 12:50:24,534 - Metrics: {'cpu': 14.0, 'memory': 80.7, 'disk': 31.0}
+2026-03-23 12:50:24,535 - Alerts: ['High Memory usage']
+2026-03-23 12:50:26,572 - Metrics: {'cpu': 15.7, 'memory': 80.7, 'disk': 31.0}
+2026-03-23 12:50:26,573 - Alerts: ['High Memory usage']
+2026-03-23 12:50:30,537 - Metrics: {'cpu': 21.2, 'memory': 81.3, 'disk': 31.0}
+2026-03-23 12:50:30,537 - Alerts: ['High Memory usage']
+2026-03-23 12:50:32,577 - Metrics: {'cpu': 25.4, 'memory': 81.7, 'disk': 31.0}
+2026-03-23 12:50:32,577 - Alerts: ['High Memory usage']
+2026-03-23 12:50:36,541 - Metrics: {'cpu': 29.4, 'memory': 81.9, 'disk': 31.0}
+2026-03-23 12:50:36,542 - Alerts: ['High Memory usage']
+2026-03-23 12:50:38,579 - Metrics: {'cpu': 32.0, 'memory': 81.7, 'disk': 31.0}
+2026-03-23 12:50:38,580 - Alerts: ['High Memory usage']
+2026-03-23 12:50:42,546 - Metrics: {'cpu': 14.3, 'memory': 81.2, 'disk': 31.0}
+2026-03-23 12:50:42,546 - Alerts: ['High Memory usage']
+2026-03-23 12:50:44,584 - Metrics: {'cpu': 21.2, 'memory': 81.2, 'disk': 31.0}
+2026-03-23 12:50:44,585 - Alerts: ['High Memory usage']
+2026-03-23 12:50:48,550 - Metrics: {'cpu': 41.5, 'memory': 81.8, 'disk': 31.0}
+2026-03-23 12:50:48,552 - Alerts: ['High Memory usage']
+2026-03-23 12:50:50,587 - Metrics: {'cpu': 43.4, 'memory': 81.7, 'disk': 31.0}
+2026-03-23 12:50:50,587 - Alerts: ['High Memory usage']
+2026-03-23 12:50:54,555 - Metrics: {'cpu': 17.9, 'memory': 82.0, 'disk': 31.0}
+2026-03-23 12:50:54,556 - Alerts: ['High Memory usage']
+2026-03-23 12:50:56,597 - Metrics: {'cpu': 15.3, 'memory': 82.1, 'disk': 31.0}
+2026-03-23 12:50:56,601 - Alerts: ['High Memory usage']
+2026-03-23 12:51:00,557 - Metrics: {'cpu': 11.7, 'memory': 82.1, 'disk': 31.0}
+2026-03-23 12:51:00,557 - Alerts: ['High Memory usage']
+2026-03-23 12:51:02,608 - Metrics: {'cpu': 15.8, 'memory': 82.1, 'disk': 31.0}
+2026-03-23 12:51:02,611 - Alerts: ['High Memory usage']
+2026-03-23 12:51:06,564 - Metrics: {'cpu': 20.9, 'memory': 82.2, 'disk': 31.0}
+2026-03-23 12:51:06,566 - Alerts: ['High Memory usage']
+2026-03-23 12:51:08,613 - Metrics: {'cpu': 13.5, 'memory': 82.1, 'disk': 31.0}
+2026-03-23 12:51:08,614 - Alerts: ['High Memory usage']
+2026-03-23 12:51:12,569 - Metrics: {'cpu': 17.6, 'memory': 82.0, 'disk': 31.0}
+2026-03-23 12:51:12,574 - Alerts: ['High Memory usage']
+2026-03-23 12:51:14,617 - Metrics: {'cpu': 16.0, 'memory': 82.0, 'disk': 31.0}
+2026-03-23 12:51:14,618 - Alerts: ['High Memory usage']
+2026-03-23 12:51:18,582 - Metrics: {'cpu': 17.8, 'memory': 82.0, 'disk': 31.0}
+2026-03-23 12:51:18,586 - Alerts: ['High Memory usage']
+2026-03-23 12:51:20,621 - Metrics: {'cpu': 17.5, 'memory': 82.0, 'disk': 31.0}
+2026-03-23 12:51:20,622 - Alerts: ['High Memory usage']
+2026-03-23 12:51:24,609 - Metrics: {'cpu': 30.7, 'memory': 82.4, 'disk': 31.0}
+2026-03-23 12:51:24,609 - Alerts: ['High Memory usage']
+2026-03-23 12:51:26,628 - Metrics: {'cpu': 28.9, 'memory': 82.8, 'disk': 31.0}
+2026-03-23 12:51:26,628 - Alerts: ['High Memory usage']
+2026-03-23 12:51:30,612 - Metrics: {'cpu': 24.6, 'memory': 82.1, 'disk': 31.0}
+2026-03-23 12:51:30,613 - Alerts: ['High Memory usage']
+2026-03-23 12:51:32,635 - Metrics: {'cpu': 22.5, 'memory': 81.4, 'disk': 31.0}
+2026-03-23 12:51:32,637 - Alerts: ['High Memory usage']
+2026-03-23 12:51:36,619 - Metrics: {'cpu': 27.8, 'memory': 81.5, 'disk': 31.0}
+2026-03-23 12:51:36,620 - Alerts: ['High Memory usage']
+2026-03-23 12:51:38,657 - Metrics: {'cpu': 24.9, 'memory': 81.4, 'disk': 31.0}
+2026-03-23 12:51:38,657 - Alerts: ['High Memory usage']
+2026-03-23 12:51:42,625 - Metrics: {'cpu': 14.3, 'memory': 81.2, 'disk': 31.0}
+2026-03-23 12:51:42,634 - Alerts: ['High Memory usage']
+2026-03-23 12:51:44,685 - Metrics: {'cpu': 9.7, 'memory': 81.0, 'disk': 31.0}
+2026-03-23 12:51:44,685 - Alerts: ['High Memory usage']
+2026-03-23 12:51:48,639 - Metrics: {'cpu': 15.0, 'memory': 80.7, 'disk': 31.0}
+2026-03-23 12:51:48,640 - Alerts: ['High Memory usage']
+2026-03-23 12:51:50,687 - Metrics: {'cpu': 16.0, 'memory': 80.5, 'disk': 31.0}
+2026-03-23 12:51:50,688 - Alerts: ['High Memory usage']
+2026-03-23 12:51:54,643 - Metrics: {'cpu': 16.1, 'memory': 80.8, 'disk': 31.0}
+2026-03-23 12:51:54,648 - Alerts: ['High Memory usage']
+2026-03-23 12:51:56,689 - Metrics: {'cpu': 16.7, 'memory': 80.6, 'disk': 31.0}
+2026-03-23 12:51:56,689 - Alerts: ['High Memory usage']
+2026-03-23 12:52:00,649 - Metrics: {'cpu': 12.0, 'memory': 79.0, 'disk': 31.0}
+2026-03-23 12:52:02,691 - Metrics: {'cpu': 13.3, 'memory': 79.0, 'disk': 31.0}
+2026-03-23 12:52:06,654 - Metrics: {'cpu': 22.5, 'memory': 76.4, 'disk': 31.0}
+2026-03-23 12:52:08,699 - Metrics: {'cpu': 31.9, 'memory': 71.2, 'disk': 31.0}
+2026-03-23 12:52:14,703 - Metrics: {'cpu': 27.6, 'memory': 49.5, 'disk': 31.0}
+2026-03-23 12:52:20,705 - Metrics: {'cpu': 20.0, 'memory': 49.8, 'disk': 31.0}
